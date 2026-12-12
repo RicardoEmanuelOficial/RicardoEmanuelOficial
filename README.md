@@ -55,9 +55,7 @@ Estas são as tecnologias que estou estudando e praticando atualmente:
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
 </div>
-  <img height="165"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=RicardoEmanuelOficial&layout=compact&theme=tokyonight&hide_border=true"
-    alt="Linguagens mais utilizadas" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RicardoEmanuelOficial&theme=tokyonight&show_icons=true&hide_border=true&layout=compact" alt="RicardoEmanuelOficial's GitHub Stats" />
 > As tecnologias listadas representam áreas de estudo e prática — não uma declaração de domínio profissional.
 
 ## 🌍 Idiomas
@@ -68,13 +66,17 @@ Estas são as tecnologias que estou estudando e praticando atualmente:
 - **Russo:** conhecimentos iniciais.
 
 ## 📊📈 Estatísticas e Atividade do GitHub
+<div align="center" data-importer="border"> 
+
+  <img src="https://streak-stats.demolab.com?user=RicardoEmanuelOficial&theme=tokyonight&hide_border=true" alt="RicardoEmanuelOficial's GitHub Stats" />
+
+
+</div>
+
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=RicardoEmanuelOficial&theme=tokyo-night&hide_border=true" alt="Gráfico de atividade do GitHub" />
 </p>
 
-<img height="165"
-  src="https://github-stats-extended.vercel.app/api?username=RicardoEmanuelOficial&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
-  alt="Estatísticas do GitHub" />
 
 ## 🎯 Objetivo
 
